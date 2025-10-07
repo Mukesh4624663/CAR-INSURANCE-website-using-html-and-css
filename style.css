@@ -1,0 +1,370 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    height: 25vh;
+    background: rgb(77, 72, 72);
+}             
+            /* header div1 */
+    .logo h1::first-letter{
+        color: white;
+        background-color: blue;
+        border-top-right-radius: 15px;
+    }
+
+                /* header div2 */
+
+    .links1{
+        position: relative;
+        top: 15%;
+    }
+
+    .links1 ul{
+        width: 80%;
+        display: flex;
+        float: right;
+        justify-content:space-evenly;
+        list-style: none;
+        margin-right: 4em;
+    }
+
+    .links1 ul li a{
+        color: black;
+        text-decoration: none;
+        font-size: 1.4em;
+    }
+
+    .sub_head_1{
+        display: none;
+    }
+
+    .links1 ul li:hover .sub_head_1{
+        display: block;
+        position: absolute;
+        background: rgb(102, 100, 100);
+        width: 18%;
+
+    }
+
+    .links1 ul li:hover .sub_head_1 ul{
+        display: block;
+        margin-right: 1.4em;
+
+    }
+
+    
+    .links1 ul li:hover .sub_head_1 li{
+        background: transparent;
+        text-align: left;
+        font-size: 15px;
+        padding: 4px 0px;
+    }
+
+                    /* header div3 */
+
+    .links2{
+        position: relative;
+        top: 30%;
+    }
+
+    .links2 ul{
+        width: 30%;
+        display: flex;
+        float: right;
+        list-style: none;
+    }
+
+    .links2 ul li a{
+        color: black;
+        text-decoration: none;
+        margin-left: 3em;
+        font-size: 1.4em;
+
+    }
+
+    
+    .sub_head_1{
+        display: none;
+    }
+
+    .links2 ul li:hover .sub_head_1{
+        display: block;
+        position: absolute;
+        background: rgb(102, 100, 100);
+        width: 16%;
+    }
+
+    .links2 ul li:hover .sub_head_1 ul{
+        display: block;
+        margin-right: 9em;
+
+    }
+
+    
+    .links2 ul li:hover .sub_head_1 li{
+        background: transparent;
+        text-align: left;
+        font-size: 15px;
+    } 
+    
+
+                         /* section 1 */
+
+.section1{
+    background-image: url(./car\ img2.jpeg);
+    height: 100vh;
+    width: 100wh;
+    background-size: cover;
+    /* position: relative; */
+} 
+
+.divsec1{
+    color: white;
+    width: 100%;
+    height: 100%;
+     display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% -50%); */
+} 
+
+.divsec1 h1{
+    font-size: 3em;
+    margin-top: 3em;
+    padding: 0.5em;
+}
+
+.p1below{
+    text-align: center;
+}
+.pbold{
+    font-size: 1.2em;
+    padding-top: 0.8em;
+}
+.fa-solid{
+    font-size: 2.5em;
+    padding-top: 0.2em;
+}
+
+
+                        /* section2 */
+.section2{
+    height: auto;
+    background-color: black;
+    color: white;
+}   
+
+.divsec2{
+    padding-top: 3em;
+    text-align: center;
+}
+
+.divsec2 h1{
+    font-size: 2.5em;
+}
+.divsec2 p{
+    font-size: 1.2em;
+}
+
+.divsec3{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    padding: 5em;
+}
+
+.btn{
+    margin-top: 2em;
+    border-radius: 40px;
+    border: 2px solid orange;
+    color: brown;
+    width: 50%;
+    height: 20%;
+    cursor: pointer;
+}
+
+.divsec4{
+    display: flex;
+    justify-content: space-evenly;
+    width: 70%;
+    padding-top: 5em;
+    margin-left: 15em;
+}
+
+.divsec4 .headp1{
+    width: 40%;
+    font-size: 1.2em;
+}
+
+.divsec4 .headp2{
+    width: 60%;
+    background: orange;
+    font-size: 1.2em;
+    padding:3em 2em;
+}
+
+                    /* divsec5 */
+.divsec5{
+    display: flex;
+    justify-content: space-evenly;
+
+    
+}
+.divsec5 img{
+    height: 300px;
+    background-size: cover;
+}
+                   /* divsec */
+.divsec6{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 1.5em;
+    margin-top: 2em;
+}
+.divsec6 span{
+    color: orange;
+}
+.divsec6 h2{
+    padding-top: 5em;
+}
+
+                          /* divsec7 */
+.divsec7{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 4em;
+}
+
+.bstpho .underline{
+    text-decoration: underline;
+}
+.bstpho h1{
+    font-size: 2.5em;
+} 
+.bstpho p{
+    font-size: 1.2em;
+    padding:1em 0px; 
+} 
+
+.bstpho .bkcolor{
+    background: orange;
+    margin-top: 2em;
+    width: 90%;
+}
+
+.pho img{
+    height: 300px;
+    border-radius: 50%;
+    width: 350px;
+    margin-top: 7em;
+}
+
+.divsec8 .faq{
+    text-align: center;
+    font-size: 3em;
+    margin-top: 3em;
+}
+.divsec8 p{
+    text-align: center;
+    font-size: 1.5em;
+}
+
+                      /* divsec9 */
+.accordion{
+    width: 70%;
+    margin-left: 15%;
+    margin-top: 3em;
+}
+
+                        /* divsec10 */
+.divsec10{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 5em;
+}
+.divsec10 img{
+    height: 200px;
+    width: 400px;
+}
+.divsec10 h1{
+    font-size: 2.5em;
+}
+
+                 /* divsec11 */
+.divsec11{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5em;
+    font-size: 1.2em;
+    justify-content: space-evenly;
+}
+.divsec11 .contact h1{
+    font-size: 2em;
+}
+
+.divsec11 .form input{
+    background: none;
+    border: 2px solid orange;
+    font-size: 1.2em;
+    padding: 1em;
+    margin: 0.2em;
+    color: white;
+    
+}
+.divsec11 .form textarea{
+    background: none;
+    border: 2px solid orange;
+    color: white;
+    font-size: 1.2em;
+    font-size: 1.2em;
+    padding: 1em;
+    width: 97%;
+    
+}
+
+.form textarea{
+    margin-left: 5px;
+}
+
+.btn1{
+    height: 4em;
+    width: 50%;
+    border-radius: 40px;
+    border: 2px solid orange;
+    cursor: pointer;
+}
+
+.fa-brands{
+    font-size: 2em;
+    padding: 0px 10px;
+    color: orange;
+}
+
+
+                            /* section3 */
+.section3{
+    background-color: rgb(187, 181, 181);
+    text-align: center;
+    padding-top: 2em;
+}
+.section3 .footerp{
+    font-size: 1.5em;
+    padding: 16px;
+}
+.section3 .footera{
+    padding: 8px;
+}
+.section3 a{
+    color: brown;
+
+}
